@@ -53,7 +53,7 @@ export default function Contact() {
   ];
 
   return (
-    <section id="contact" className="bg-blueprint py-24 sm:py-32">
+    <section id="contact" className="bg-blueprint py-14 sm:py-22">
       <div className="container-site">
         <SectionHeading
           index="08"

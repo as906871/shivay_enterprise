@@ -1,8 +1,8 @@
-import { ArrowUpRight } from 'lucide-react';
+// import { ArrowUpRight } from 'lucide-react'; // used by the big footer wordmark (commented out below)
 import Logo from '../ui/Logo';
 import { FacebookIcon, InstagramIcon, LinkedinIcon } from '../ui/SocialIcons';
 import { NAV_LINKS, SITE } from '../../config';
-import { Reveal } from '../ui/Reveal';
+// import { Reveal } from '../ui/Reveal'; // used by the big footer wordmark (commented out below)
 
 export default function Footer() {
   const socials = [
@@ -75,7 +75,7 @@ export default function Footer() {
           </div>
         </div>
 
-        <Reveal className="overflow-hidden py-10">
+        {/* <Reveal className="overflow-hidden py-10">
           <a href="#top" className="group flex items-end justify-between gap-6">
             <span className="font-display text-[15vw] font-light leading-[0.8] tracking-tighter text-paper/90 transition-colors group-hover:text-clay-light lg:text-[11rem]">
               {SITE.shortName}
@@ -84,7 +84,7 @@ export default function Footer() {
               <ArrowUpRight size={24} />
             </span>
           </a>
-        </Reveal>
+        </Reveal> */}
 
         <div className="flex flex-col gap-3 border-t border-paper/10 py-6 text-xs text-paper/45 sm:flex-row sm:items-center sm:justify-between">
           <p>© {new Date().getFullYear()} {SITE.name}. All rights reserved.</p>
